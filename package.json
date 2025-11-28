@@ -1,9 +1,12 @@
 {
-  "name": "smart-docs-mcp",
+  "name": "@iflow-mcp/smart-docs-mcp",
   "version": "1.0.0",
   "description": "MCP server for intelligent codebase documentation analysis and generation",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "smart-docs-mcp": "./dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
